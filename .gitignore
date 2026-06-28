@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and runtime output
+*.log
+ta-vectordb.log
+web_app/web_app_debug.log
+web_app/ta-vectordb.log
+
+# Local user/session data
+user_data/
+web_app/user_data/
+*.backup
+
+# Local vector database storage
+customer_support_chat/data/qdrant_storage/
+
+# Generated caches/build output
+build/
+dist/
+*.egg-info/
+
+# Local temporary database files
+database.db
+travel.db
+travel2.db
